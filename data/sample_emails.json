@@ -1,0 +1,27 @@
+[
+  {
+    "label": "phishing",
+    "subject": "Urgent - Your account has been suspended",
+    "body": "Dear Valued Customer, We have detected unusual activity on your account. Your access has been temporarily suspended. To restore your account immediately, please verify your identity by clicking the link below. You must complete this within 24 hours or your account will be permanently closed. Click here to confirm your password and unlock your account. Best regards, Security Team"
+  },
+  {
+    "label": "phishing",
+    "subject": "You have won a prize - Claim now",
+    "body": "Congratulations! You have been selected as a winner. Claim your $1000 cash prize by clicking below. Act now - this offer expires in 48 hours. Enter your bank details to receive the wire transfer. Limited time only."
+  },
+  {
+    "label": "phishing",
+    "subject": "IRS Tax Refund - Action Required",
+    "body": "Dear Taxpayer, You are eligible for a tax refund. Please confirm your SSN and routing number to receive your refund. The IRS requires you to verify your identity immediately. Click the attachment to complete the form. Do not delay."
+  },
+  {
+    "label": "legitimate",
+    "subject": "Receipt for your order #2847",
+    "body": "Hi, Thanks for your order. Your payment has been received. We will send a tracking number when the package ships. You can check status in your account under Orders. Questions? Reply to this email."
+  },
+  {
+    "label": "legitimate",
+    "subject": "Your password was changed",
+    "body": "We're letting you know that your password was recently changed. If you made this change, no action is needed. If you did not change your password, please secure your account from the security settings page."
+  }
+]

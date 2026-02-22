@@ -1,0 +1,7 @@
+Flask>=3.0.0
+Werkzeug>=3.0.0
+
+# ML training (optional; app runs without these if no model is trained)
+scikit-learn>=1.3.0
+pandas>=2.0.0
+joblib>=1.3.0

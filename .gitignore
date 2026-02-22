@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Trained model (large; train locally or CI)
+data/models/*.joblib
+
+# Raw datasets (optional; users download via script)
+# Uncomment to avoid pushing large CSVs:
+# data/raw/*.csv
+# data/raw/*.zip
+
+# Environment and secrets
+.env
+.env.local
+*.pem
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+.cache/
